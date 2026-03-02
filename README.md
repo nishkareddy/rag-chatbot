@@ -1,6 +1,11 @@
 # Lexis — RAG Chatbot
 
-A portfolio-grade Retrieval-Augmented Generation chatbot. Upload PDFs or text files and ask natural-language questions — answers are grounded in your documents, powered by Claude.
+A portfolio-grade Retrieval-Augmented Generation chatbot. Upload PDFs or text files and ask natural-language questions — answers are grounded in your documents.
+
+
+<img width="1437" height="658" alt="image" src="https://github.com/user-attachments/assets/32c35df7-e1ab-4d68-9f7e-5ff4f7b01632" />
+
+
 
 ## Stack
 
